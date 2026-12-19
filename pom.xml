@@ -7,6 +7,7 @@
   <name>NoCall</name>
   <description>Java client for the NoCall API: phone number lookup, spam call and SMS scam checks.</description>
   <url>https://nocall.io</url>
+  <licenses><license><name>MIT</name><url>https://opensource.org/license/mit</url></license></licenses>
   <scm><url>https://github.com/NoCall-App/nocall-java</url></scm>
   <properties>
     <maven.compiler.release>11</maven.compiler.release>
